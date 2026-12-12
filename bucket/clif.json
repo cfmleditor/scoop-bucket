@@ -1,16 +1,16 @@
 {
-    "version": "0.9.2",
+    "version": "0.9.3",
     "description": "CFML language server and command-line checks: CFLint, unresolved calls, references (formerly cfmleditor-lsp)",
     "homepage": "https://github.com/cfmleditor/clif",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cfmleditor/clif/releases/download/v0.9.2/clif-windows-amd64.zip",
-            "hash": "fa9f9771d8597b99ebad78dbc1d6c4eeed49beb5cd26cdab17395a8153f68d92"
+            "url": "https://github.com/cfmleditor/clif/releases/download/v0.9.3/clif-windows-amd64.zip",
+            "hash": "bf46e362e4ddf84d512bd441e7d87f41019831d06300cdbb7d71d30537204a19"
         },
         "arm64": {
-            "url": "https://github.com/cfmleditor/clif/releases/download/v0.9.2/clif-windows-amd64.zip",
-            "hash": "fa9f9771d8597b99ebad78dbc1d6c4eeed49beb5cd26cdab17395a8153f68d92"
+            "url": "https://github.com/cfmleditor/clif/releases/download/v0.9.3/clif-windows-amd64.zip",
+            "hash": "bf46e362e4ddf84d512bd441e7d87f41019831d06300cdbb7d71d30537204a19"
         }
     },
     "bin": [
